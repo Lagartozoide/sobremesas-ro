@@ -1,6 +1,13 @@
 {
   "productos": [
     {
+      "nombre": "Pan dulce con frutas abrillantadas y frutos secos",
+      "categoria": "Pan dulce",
+      "descripcion": "Para los que les gusta el clasico combinado!",
+      "precio": "$14.000",
+      "disponible": true
+    },
+    {
       "nombre": "Pan dulce con fruta abrillantada",
       "categoria": "Pan dulce",
       "descripcion": "Tamaño mediano 500g. Con glasé (Opcional).",
