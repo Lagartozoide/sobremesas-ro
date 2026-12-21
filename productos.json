@@ -5,6 +5,7 @@
       "categoria": "Pan dulce",
       "descripcion": "Para los que les gusta el clasico combinado!",
       "precio": "$14.000",
+      "foto": "img/pan dulce fruta abrillantada y secos.webp",
       "disponible": true
     },
     {
@@ -12,6 +13,7 @@
       "categoria": "Pan dulce",
       "descripcion": "Tamaño mediano 500g. Con glasé (Opcional).",
       "precio": "$12.000",
+      "foto": "img/pan dulce fruta abrillantada.webp",
       "disponible": true
     },
     {
@@ -27,6 +29,7 @@
       "categoria": "Pan dulce",
       "descripcion": "Peso de 500 g. Con glasé (Opcional).",
       "precio": "$17.000",
+      "foto": "img/pan dulce frutos secos.webp",
       "disponible": true
     },
     {
