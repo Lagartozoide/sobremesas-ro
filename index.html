@@ -73,6 +73,17 @@ nav,nav.abierto{display:flex;position:static;border:0;padding:0;gap:2rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .cat{margin-top:2.5rem}.cat+.grilla{margin-top:1rem}h4{font:400 1.25rem/1.2 Gloock,serif}.precio{font-weight:700;font-size:1.3rem;color:var(--rosa)}
+[hidden]{display:none!important}
+.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
+#barra{position:fixed;left:18px;right:92px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:30;min-height:60px;border-radius:99px;background:var(--choco);color:#fff;border:0;font:700 1rem Karla,sans-serif;display:flex;align-items:center;justify-content:space-between;padding:0 1.4rem;box-shadow:0 6px 18px #0005;cursor:pointer}
+.it{display:grid;grid-template-columns:1fr auto;gap:.3rem .8rem;padding:.8rem 0;border-bottom:1px solid var(--kraft)}
+.qty{display:flex;align-items:center;gap:.2rem}
+.qty button{width:44px;height:44px;border-radius:50%;border:2px solid var(--choco);background:none;font:700 1.2rem Karla;color:var(--choco);cursor:pointer}
+.qty b{min-width:1.6rem;text-align:center}
+#carrito label{display:block;font-weight:700;margin-top:.9rem}
+#carrito input,#carrito select,#carrito textarea{width:100%;font:inherit;padding:.7rem;border:2px solid var(--kraft);border-radius:12px;background:#fff;color:var(--choco)}
+.tot{font:1.5rem Gloock,serif;margin:1rem 0 .2rem}
+.fila{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
 </style>
 </head>
 <body>
@@ -116,9 +127,10 @@ nav,nav.abierto{display:flex;position:static;border:0;padding:0;gap:2rem}
 </div></div></section>
 <section id="ubicacion"><div class="wrap dos">
 <div>
-<h2>Dónde estamos</h2>
+<h2>Dónde entregamos</h2>
 <p>📍 Caseros, Tres de Febrero, Buenos Aires</p>
-<p><strong>Dirección o punto de retiro:</strong> [COMPLETAR]<br><strong>Horarios:</strong> [COMPLETAR]<br><strong>Correo:</strong> [tu-correo@ejemplo.com]<br><strong>WhatsApp:</strong> <a data-wa="¡Hola Ro!" href="#">11 5838-5797</a><br><strong>Instagram:</strong> <a href="https://www.instagram.com/sobremesas.ro/" target="_blank" rel="noopener">@sobremesas.ro</a></p>
+<p>Hacemos <strong>envíos a domicilio</strong>; no tenemos local a la calle.</p>
+<p><strong>Horarios de atención:</strong><br>Mañana: 8:30 a 12 hs<br>Tarde: 16 a 20 hs<br><strong>Correo:</strong> <a href="mailto:lamasaderochi@gmail.com">lamasaderochi@gmail.com</a><br><strong>WhatsApp:</strong> <a data-wa="¡Hola Ro!" href="#">11 5838-5797</a><br><strong>Instagram:</strong> <a href="https://www.instagram.com/sobremesas.ro/" target="_blank" rel="noopener">@sobremesas.ro</a></p>
 </div>
 <iframe title="Mapa de Caseros, Tres de Febrero" loading="lazy" src="https://www.google.com/maps?q=Caseros,+Tres+de+Febrero,+Buenos+Aires&output=embed"></iframe>
 </div></section>
@@ -129,21 +141,33 @@ nav,nav.abierto{display:flex;position:static;border:0;padding:0;gap:2rem}
 </div></footer>
 <dialog id="privacidad" aria-labelledby="tp">
 <h2 id="tp">Política de Privacidad</h2>
-<p>Este sitio no tiene formularios ni cobros en línea, y no guarda datos bancarios ni de tarjetas.</p>
+<p>El pedido que armás se guarda solo en tu dispositivo hasta que lo enviás por WhatsApp. Este sitio no tiene cobros en línea, y no guarda datos bancarios ni de tarjetas.</p>
 <p>Los pedidos se coordinan por WhatsApp o Instagram. Usamos tu nombre, teléfono y datos de entrega solo para responder consultas y gestionar tu pedido. No los vendemos.</p>
 <p>El mapa de Google, las fuentes de Google, GitHub, WhatsApp e Instagram son servicios de terceros con sus propias políticas, y pueden recibir datos técnicos como tu dirección IP.</p>
-<p>Podés pedir acceso, corrección o eliminación de tus datos al WhatsApp 11 5838-5797 o a [tu-correo@ejemplo.com].</p>
+<p>Podés pedir acceso, corrección o eliminación de tus datos al WhatsApp 11 5838-5797 o a lamasaderochi@gmail.com.</p>
 <form method="dialog"><button class="btn">Cerrar</button></form>
 </dialog>
 <dialog id="terminos" aria-labelledby="tt">
 <h2 id="tt">Términos y Condiciones</h2>
-<p>Este sitio es un catálogo informativo. Un pedido queda confirmado cuando lo acordamos por WhatsApp o mensaje directo.</p>
-<p>Precio, disponibilidad, forma de pago, seña, entrega o retiro y cambios o cancelaciones se informan y acuerdan antes de confirmar. No se cargan datos bancarios en este sitio.</p>
+<p>Atendemos de 8:30 a 12 hs y de 16 a 20 hs. Este sitio es un catálogo informativo. Un pedido queda confirmado cuando lo acordamos por WhatsApp o mensaje directo.</p>
+<p>Precio, disponibilidad, forma de pago, seña, entrega a domicilio y cambios o cancelaciones se informan y acuerdan antes de confirmar. No se cargan datos bancarios en este sitio.</p>
 <p>Los precios pueden cambiar; vale el confirmado al hacer el pedido. Las fotos son ilustrativas: al ser productos artesanales, pueden variar forma, tamaño y decoración.</p>
 <p>Si tenés alergias o restricciones alimentarias, consultá los ingredientes antes de pedir.</p>
 <p>Estos términos no limitan los derechos que te reconoce la normativa de defensa del consumidor.</p>
 <form method="dialog"><button class="btn">Cerrar</button></form>
 </dialog>
+<dialog id="carrito" aria-labelledby="tc">
+<h2 id="tc">Tu pedido</h2>
+<div id="items"></div>
+<p class="tot" id="total"></p>
+<p><small>Total estimado: Ro te confirma precio final y disponibilidad por WhatsApp.</small></p>
+<label for="f-fecha">¿Para qué día lo querés?</label><input type="date" id="f-fecha">
+<label for="f-ent">Dirección de entrega (calle, número y localidad)</label><input id="f-ent" autocomplete="street-address">
+<label for="f-nom">Tu nombre</label><input id="f-nom" autocomplete="given-name">
+<label for="f-nota">Aclaraciones (opcional)</label><textarea id="f-nota" rows="2"></textarea>
+<div class="fila"><button class="btn" id="enviar" type="button">Enviar pedido por WhatsApp</button><button class="btn linea" id="seguir" type="button">Seguir mirando</button></div>
+</dialog>
+<button id="barra" type="button" hidden><span id="b-n"></span><span id="b-t"></span></button>
 <a class="wa" data-wa="¡Hola Ro! Vi tu página y quiero hacer una consulta." href="#" aria-label="Escribir por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.500z"/><path d="M8.500 8c0 4 3.500 7.500 7.500 7.500l1-1.800-2.500-1.200-1 1c-1.500-.6-2.600-1.700-3.200-3.200l1-1L10 7z"/></svg></a>
 <script>
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/5491158385797?text='+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
@@ -162,9 +186,34 @@ productos.filter(p=>p.disponible!==false).forEach(p=>{const c=p.categoria||'Otro
 if(!g[c]){L.append(el('h3',c,'cat'));g[c]=el('div','','grilla');L.append(g[c])}
 const a=el('article'),d=el('div');
 if(p.foto){const i=el('img');i.src=R+encodeURI(p.foto.replace(/^\//,''));i.alt=p.nombre;i.loading='lazy';a.append(i)}
-const w=el('a','Pedir','btn');w.href='https://wa.me/5491158385797?text='+encodeURIComponent('¡Hola Ro! Quiero consultar por: '+p.nombre+' ('+(p.descripcion||'').split('.')[0]+') '+p.precio);w.target='_blank';w.rel='noopener';
+const w=el('button','Agregar al pedido','btn');w.type='button';w.onclick=()=>agregar(p,w);
 d.append(el('h4',p.nombre),el('p',p.descripcion),el('p',p.precio,'precio'),w);a.append(d);g[c].append(a)})
 }).catch(()=>{});
+let C={};try{C=JSON.parse(localStorage.getItem('pedidoRo'))||{}}catch(e){}
+const $=id=>document.getElementById(id),$$=n=>'$'+n.toLocaleString('es-AR');
+const clave=p=>p.nombre+'|'+(p.descripcion||'').split('.')[0];
+const rango=p=>{const m=(p.precio||'').match(/\d[\d.]*/g)||['0'];const v=m.map(x=>+x.replace(/\./g,''));return[v[0],v[v.length-1]]};
+function guardar(){try{localStorage.setItem('pedidoRo',JSON.stringify(C))}catch(e){}dibujar()}
+function agregar(p,b){const k=clave(p);C[k]=C[k]||{p,q:0};C[k].p=p;C[k].q++;guardar();if(b){b.textContent='✓ Agregado';setTimeout(()=>b.textContent='Agregar al pedido',900)}}
+function totales(){let a=0,z=0,n=0;Object.values(C).forEach(({p,q})=>{const[r1,r2]=rango(p);a+=r1*q;z+=r2*q;n+=q});return{a,z,n}}
+const txtTot=t=>t.a===t.z?$$(t.a):$$(t.a)+' a '+$$(t.z);
+function dibujar(){const t=totales(),L=$('items');L.textContent='';
+Object.entries(C).forEach(([k,o])=>{const f=el('div','','it'),i=el('div');i.append(el('strong',o.p.nombre),el('br'),el('small',(o.p.descripcion||'').split('.')[0]+' · '+o.p.precio));
+const q=el('div','','qty'),mk=(s,l,d)=>{const b=el('button',s);b.type='button';b.setAttribute('aria-label',l);b.onclick=()=>{o.q+=d;if(o.q<1)delete C[k];guardar()};return b};
+q.append(mk('−','Quitar uno',-1),el('b',o.q),mk('+','Agregar uno',1));f.append(i,q);L.append(f)});
+$('total').textContent=t.n?'Total estimado: '+txtTot(t):'Tu pedido está vacío.';
+$('barra').hidden=!t.n;$('b-n').textContent='Ver pedido ('+t.n+')';$('b-t').textContent=txtTot(t);$('enviar').disabled=!t.n}
+$('barra').onclick=()=>$('carrito').showModal();$('seguir').onclick=()=>$('carrito').close();
+const hoy=new Date();$('f-fecha').min=hoy.getFullYear()+'-'+String(hoy.getMonth()+1).padStart(2,'0')+'-'+String(hoy.getDate()).padStart(2,'0');
+$('enviar').onclick=()=>{const t=totales();if(!t.n)return;const f=$('f-fecha').value;
+const fe=f?new Date(f+'T12:00').toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}):'lo antes posible';
+let m='¡Hola Ro! Quiero hacer este pedido:\n';
+Object.values(C).forEach(({p,q})=>{m+='• '+q+' x '+p.nombre+' ('+(p.descripcion||'').split('.')[0]+') – '+p.precio+'\n'});
+m+='\nTotal estimado: '+txtTot(t)+'\nPara: '+fe+'\nEnvío a domicilio'+($('f-ent').value.trim()?': '+$('f-ent').value.trim():' (te paso la dirección)');
+if($('f-nom').value.trim())m+='\nNombre: '+$('f-nom').value.trim();
+if($('f-nota').value.trim())m+='\nAclaraciones: '+$('f-nota').value.trim();
+window.open('https://wa.me/5491158385797?text='+encodeURIComponent(m),'_blank','noopener')};
+dibujar();
 </script>
 </body>
 </html>
