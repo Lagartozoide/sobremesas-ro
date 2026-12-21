@@ -1,0 +1,25 @@
+media:
+  input: img
+  output: img
+content:
+  - name: productos
+    label: Productos y precios
+    type: file
+    path: productos.json
+    format: json
+    fields:
+      - name: productos
+        label: Productos
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string, required: true }
+          - name: categoria
+            label: Categoría
+            type: select
+            options:
+              values: [Pan dulce, Budines, Brownies, Chipá, Otros]
+          - { name: descripcion, label: Descripción, type: text }
+          - { name: precio, label: "Precio (ej. $8.000)", type: string, required: true }
+          - { name: foto, label: Foto, type: image }
+          - { name: disponible, label: Disponible, type: boolean, default: true }
