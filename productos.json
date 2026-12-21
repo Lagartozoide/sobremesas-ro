@@ -46,29 +46,29 @@
     {
       "nombre": "Budín de limón",
       "categoria": "Budines",
-      "descripcion": "Budín mediano de 500g. Con glasé (Opcional).",
-      "precio": "$11.000",
+      "descripcion": "Budín mediano. Con glasé (Opcional).",
+      "precio": "$12.000",
       "disponible": true
     },
     {
       "nombre": "Budín con fruta abrillantada",
       "categoria": "Budines",
-      "descripcion": "Budín mediano de 500 g. Con glasé (Opcional).",
-      "precio": "$11.500",
+      "descripcion": "Budín mediano. Con glasé (Opcional).",
+      "precio": "$12.500",
       "disponible": true
     },
     {
       "nombre": "Budín con chips de chocolate",
       "categoria": "Budines",
-      "descripcion": "Budín mediano de 500 g. Con glasé (Opcional).",
-      "precio": "$11.000",
+      "descripcion": "Budín mediano. Con glasé (Opcional).",
+      "precio": "$13.000",
       "disponible": true
     },
     {
       "nombre": "Budín de frutos secos",
       "categoria": "Budines",
-      "descripcion": "Budín mediano de 500g. Con glasé (Opcional).",
-      "precio": "$12.000",
+      "descripcion": "Budín mediano. Con glasé (Opcional).",
+      "precio": "$14.500",
       "disponible": true
     },
     {
