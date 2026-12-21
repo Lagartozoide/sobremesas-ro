@@ -5,7 +5,6 @@
       "categoria": "Pan dulce",
       "descripcion": "500 g",
       "precio": "$12.000",
-      "foto": "",
       "disponible": true
     },
     {
@@ -21,7 +20,6 @@
       "categoria": "Pan dulce",
       "descripcion": "500 g",
       "precio": "$17.000",
-      "foto": "",
       "disponible": true
     },
     {
@@ -29,7 +27,6 @@
       "categoria": "Pan dulce",
       "descripcion": "500 g. Consultá ingredientes y elaboración antes de pedir.",
       "precio": "$14.000",
-      "foto": "",
       "disponible": true
     },
     {
@@ -37,7 +34,6 @@
       "categoria": "Pan dulce",
       "descripcion": "500 g. Consultá ingredientes y elaboración antes de pedir.",
       "precio": "$16.000",
-      "foto": "",
       "disponible": true
     },
     {
@@ -45,71 +41,34 @@
       "categoria": "Pan dulce",
       "descripcion": "500 g. Consultá ingredientes y elaboración antes de pedir.",
       "precio": "$19.000",
-      "foto": "",
       "disponible": true
     },
     {
       "nombre": "Budín de limón",
       "categoria": "Budines",
-      "descripcion": "Budín grande (900 g a 1 kg). Con glasé.",
-      "precio": "$10.000",
-      "foto": "",
+      "descripcion": "Budín mediano de 500g. Con glasé.",
+      "precio": "$11.000",
       "disponible": true
     },
     {
       "nombre": "Budín con fruta abrillantada",
       "categoria": "Budines",
-      "descripcion": "Budín grande (900 g a 1 kg)",
+      "descripcion": "Budín de 500g",
       "precio": "$11.500",
-      "foto": "",
       "disponible": true
     },
     {
       "nombre": "Budín con chips de chocolate",
       "categoria": "Budines",
-      "descripcion": "Budín grande (900 g a 1 kg)",
-      "precio": "$13.500",
-      "foto": "",
+      "descripcion": "Budín mediano de 500g.",
+      "precio": "$11.000",
       "disponible": true
     },
     {
       "nombre": "Budín de frutos secos",
       "categoria": "Budines",
-      "descripcion": "Budín grande (900 g a 1 kg)",
-      "precio": "$16.000",
-      "foto": "",
-      "disponible": true
-    },
-    {
-      "nombre": "Budín de limón",
-      "categoria": "Budines",
-      "descripcion": "Budín mediano (500 a 550 g)",
-      "precio": "$6.000",
-      "foto": "",
-      "disponible": true
-    },
-    {
-      "nombre": "Budín con fruta abrillantada",
-      "categoria": "Budines",
-      "descripcion": "Budín mediano (500 a 550 g)",
-      "precio": "$6.800",
-      "foto": "",
-      "disponible": true
-    },
-    {
-      "nombre": "Budín con chips de chocolate",
-      "categoria": "Budines",
-      "descripcion": "Budín mediano (500 a 550 g)",
-      "precio": "$8.000",
-      "foto": "",
-      "disponible": true
-    },
-    {
-      "nombre": "Budín de frutos secos",
-      "categoria": "Budines",
-      "descripcion": "Budín mediano (500 a 550 g)",
-      "precio": "$9.500",
-      "foto": "",
+      "descripcion": "Budín mediano de 500g.",
+      "precio": "$12.000",
       "disponible": true
     },
     {
@@ -133,13 +92,12 @@
       "categoria": "Brownies",
       "descripcion": "Molde de 28 cm: base húmeda de brownie, dulce de leche repostero y merengue italiano.",
       "precio": "$18.500",
-      "foto": "",
       "disponible": true
     },
     {
       "nombre": "Chipá 1 kg",
       "categoria": "Chipá",
-      "descripcion": "Con queso pategrás.",
+      "descripcion": "Con queso de calidad.",
       "precio": "$15.000 a $16.000",
       "foto": "img/chipa.webp",
       "disponible": true
@@ -147,17 +105,15 @@
     {
       "nombre": "Chipá 500 g",
       "categoria": "Chipá",
-      "descripcion": "Con queso pategrás.",
+      "descripcion": "Con queso de calidad.",
       "precio": "$7.500 a $8.000",
-      "foto": "",
       "disponible": true
     },
     {
       "nombre": "Chipá 250 g",
       "categoria": "Chipá",
-      "descripcion": "Con queso pategrás.",
+      "descripcion": "Con queso de calidad.",
       "precio": "$3.800 a $4.000",
-      "foto": "",
       "disponible": true
     }
   ]
