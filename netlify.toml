@@ -1,0 +1,4 @@
+# No publica de nuevo (ni gasta créditos) si solo cambian productos o fotos
+[build]
+  publish = "."
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)productos.json' ':(exclude)img'"
