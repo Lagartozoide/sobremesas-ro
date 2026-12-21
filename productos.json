@@ -95,25 +95,46 @@
       "disponible": true
     },
     {
-      "nombre": "Chipá 1 kg",
+      "nombre": "Chipá crudo y congelado",
       "categoria": "Chipá",
-      "descripcion": "Con queso de calidad.",
-      "precio": "$15.000 a $16.000",
+      "descripcion": "1KG, con queso de calidad (aprox 33 unidades).",
+      "precio": "$19.500",
       "foto": "img/chipa.webp",
       "disponible": true
     },
     {
-      "nombre": "Chipá 500 g",
+      "nombre": "Chipá crudo y congelado",
       "categoria": "Chipá",
-      "descripcion": "Para acompañar unos ricos mates.",
-      "precio": "$7.500 a $8.000",
+      "descripcion": "500 g, para acompañar unos ricos mates (aprox 17 unidades).",
+      "precio": "$10.000",
       "disponible": true
     },
     {
-      "nombre": "Chipá 250 g",
+      "nombre": "Chipá ",
       "categoria": "Chipá",
-      "descripcion": "Para los fanáticos de lo salado.",
-      "precio": "$3.800 a $4.000",
+      "descripcion": "1 docena, para los fanáticos de lo salado.",
+      "precio": "$8.500",
+      "disponible": true
+    },
+    {
+      "nombre": "Chipá cocinado o cocinado y congelado",
+      "categoria": "Chipá",
+      "descripcion": "1kg, (33 unidades).",
+      "precio": "$22.000",
+      "disponible": true
+    },
+    {
+      "nombre": "Chipá cocinado o cocinado y congelado",
+      "categoria": "Chipá",
+      "descripcion": "500 g (17 unidades).",
+      "precio": "$11.500",
+      "disponible": true
+    },
+    {
+      "nombre": "Chipá cocinado o cocinado y congelado",
+      "categoria": "Chipá",
+      "descripcion": "Docena (12 unidades).",
+      "precio": "$8.500",
       "disponible": true
     }
   ]
