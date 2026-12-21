@@ -84,6 +84,14 @@ nav,nav.abierto{display:flex;position:static;border:0;padding:0;gap:2rem}
 #carrito input,#carrito select,#carrito textarea{width:100%;font:inherit;padding:.7rem;border:2px solid var(--kraft);border-radius:12px;background:#fff;color:var(--choco)}
 .tot{font:1.5rem Gloock,serif;margin:1rem 0 .2rem}
 .fila{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+article .btn{margin-top:0}
+.btns{display:grid;gap:.6rem;margin-top:auto}
+.cab{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--rosa);padding:.3rem 0}
+.cab span:last-child{min-width:8.4rem;text-align:center}
+.qty b{font-size:1.3rem}
+.wa{bottom:calc(76px + env(safe-area-inset-bottom))}
+#barra{bottom:calc(76px + env(safe-area-inset-bottom))}
+footer{padding-bottom:10rem}
 </style>
 </head>
 <body>
@@ -187,7 +195,7 @@ if(!g[c]){L.append(el('h3',c,'cat'));g[c]=el('div','','grilla');L.append(g[c])}
 const a=el('article'),d=el('div');
 if(p.foto){const i=el('img');i.src=R+encodeURI(p.foto.replace(/^\//,''));i.alt=p.nombre;i.loading='lazy';a.append(i)}
 const w=el('button','Agregar al pedido','btn');w.type='button';w.onclick=()=>agregar(p,w);
-d.append(el('h4',p.nombre),el('p',p.descripcion),el('p',p.precio,'precio'),w);a.append(d);g[c].append(a)})
+const s=el('a','Pedir solo este por WhatsApp','btn linea');s.href='https://wa.me/5491158385797?text='+encodeURIComponent('¡Hola Ro! Quiero consultar por: '+p.nombre+' ('+(p.descripcion||'').split('.')[0]+') '+p.precio);s.target='_blank';s.rel='noopener';const bs=el('span','','btns');bs.append(w,s);d.append(el('h4',p.nombre),el('p',p.descripcion),el('p',p.precio,'precio'),bs);a.append(d);g[c].append(a)})
 }).catch(()=>{});
 let C={};try{C=JSON.parse(localStorage.getItem('pedidoRo'))||{}}catch(e){}
 const $=id=>document.getElementById(id),$$=n=>'$'+n.toLocaleString('es-AR');
@@ -197,7 +205,7 @@ function guardar(){try{localStorage.setItem('pedidoRo',JSON.stringify(C))}catch(
 function agregar(p,b){const k=clave(p);C[k]=C[k]||{p,q:0};C[k].p=p;C[k].q++;guardar();if(b){b.textContent='✓ Agregado';setTimeout(()=>b.textContent='Agregar al pedido',900)}}
 function totales(){let a=0,z=0,n=0;Object.values(C).forEach(({p,q})=>{const[r1,r2]=rango(p);a+=r1*q;z+=r2*q;n+=q});return{a,z,n}}
 const txtTot=t=>t.a===t.z?$$(t.a):$$(t.a)+' a '+$$(t.z);
-function dibujar(){const t=totales(),L=$('items');L.textContent='';
+function dibujar(){const t=totales(),L=$('items');L.textContent='';if(t.n){const c=el('div','','it cab');const q=el('span','Cantidad');c.append(el('span','Producto'),q);L.append(c)}
 Object.entries(C).forEach(([k,o])=>{const f=el('div','','it'),i=el('div');i.append(el('strong',o.p.nombre),el('br'),el('small',(o.p.descripcion||'').split('.')[0]+' · '+o.p.precio));
 const q=el('div','','qty'),mk=(s,l,d)=>{const b=el('button',s);b.type='button';b.setAttribute('aria-label',l);b.onclick=()=>{o.q+=d;if(o.q<1)delete C[k];guardar()};return b};
 q.append(mk('−','Quitar uno',-1),el('b',o.q),mk('+','Agregar uno',1));f.append(i,q);L.append(f)});
