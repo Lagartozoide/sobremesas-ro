@@ -101,7 +101,7 @@
       "categoria": "Brownies",
       "descripcion": "Para compartir.",
       "precio": "$14.000",
-      "foto": "img/brownie-entero.webp",
+      "foto": "img/brownie.webp",
       "disponible": true
     },
     {
@@ -122,22 +122,9 @@
     {
       "nombre": "Chipá crudo y congelado",
       "categoria": "Chipá",
-      "descripcion": "1 docena, para los fanáticos de lo salado.",
-      "precio": "$8.500",
-      "disponible": true
-    },
-    {
-      "nombre": "Chipá crudo y congelado",
-      "categoria": "Chipá",
       "descripcion": "250 g (aprox 8-9 unidades).",
       "precio": "$5.500",
-      "disponible": true
-    },
-    {
-      "nombre": "Chipá cocinado o cocinado y congelado",
-      "categoria": "Chipá",
-      "descripcion": "1kg, (33 unidades).",
-      "precio": "$22.000",
+      "foto": "img/chipa 250g.webp",
       "disponible": true
     },
     {
@@ -145,13 +132,14 @@
       "categoria": "Chipá",
       "descripcion": "500 g (17 unidades).",
       "precio": "$11.500",
+      "foto": "img/chipa 500g.webp",
       "disponible": true
     },
     {
       "nombre": "Chipá cocinado o cocinado y congelado",
       "categoria": "Chipá",
-      "descripcion": "Docena (12 unidades).",
-      "precio": "$8.500",
+      "descripcion": "1kg, (33 unidades).",
+      "precio": "$22.000",
       "disponible": true
     },
     {
