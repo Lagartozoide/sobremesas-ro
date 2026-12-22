@@ -45,13 +45,15 @@
       "categoria": "Pan dulce",
       "descripcion": "500 g. Consultá ingredientes y elaboración antes de pedir. Con glasé (Opcional).",
       "precio": "$16.000",
+      "foto": "img/pan dulce chips de chocolate sin tacc.webp",
       "disponible": true
     },
     {
-      "nombre": "Pan dulce sin TACC con nueces y frutos secos ",
+      "nombre": "Pan dulce sin TACC con frutos secos ",
       "categoria": "Pan dulce",
       "descripcion": "500 g. Consultá ingredientes y elaboración antes de pedir. Con glasé (Opcional).",
       "precio": "$19.000",
+      "foto": "img/pan dulce frutos secos sin tacc.webp",
       "disponible": true
     },
     {
