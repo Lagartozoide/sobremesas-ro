@@ -61,6 +61,7 @@
       "categoria": "Budines",
       "descripcion": "Budín mediano. Con glasé (Opcional).",
       "precio": "$12.000",
+      "foto": "img/budin de limon.webp",
       "disponible": true
     },
     {
@@ -68,6 +69,7 @@
       "categoria": "Budines",
       "descripcion": "Budín mediano. Con glasé (Opcional).",
       "precio": "$12.500",
+      "foto": "img/budin de fruta abrillantada.webp",
       "disponible": true
     },
     {
