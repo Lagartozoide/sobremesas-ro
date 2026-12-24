@@ -131,16 +131,17 @@
     {
       "nombre": "Chipá cocinado o cocinado y congelado",
       "categoria": "Chipá",
-      "descripcion": "500 g (17 unidades).",
-      "precio": "$11.500",
-      "foto": "img/chipa 500g.webp",
+      "descripcion": "1kg, (33 unidades).",
+      "precio": "$22.000",
+      "foto": "img/chipa cocinado 1k.webp",
       "disponible": true
     },
     {
       "nombre": "Chipá cocinado o cocinado y congelado",
       "categoria": "Chipá",
-      "descripcion": "1kg, (33 unidades).",
-      "precio": "$22.000",
+      "descripcion": "500 g (17 unidades).",
+      "precio": "$11.500",
+      "foto": "img/chipa cocinado 500g.webp",
       "disponible": true
     },
     {
@@ -148,6 +149,15 @@
       "categoria": "Chipá",
       "descripcion": "250 g (aprox 8-9 unidades).",
       "precio": "$6.000",
+      "foto": "img/chipa cocinado 250g-1.webp",
+      "disponible": true
+    },
+    {
+      "nombre": "Pionono sin TACC",
+      "categoria": "Otros",
+      "descripcion": "Pionono sin relleno (200g) ",
+      "precio": "$5.500",
+      "foto": "img/pionono sin tacc.jpg",
       "disponible": true
     }
   ]
