@@ -159,6 +159,13 @@
       "precio": "$5.500",
       "foto": "img/pioniono sin tacc.jpg",
       "disponible": true
+    },
+    {
+      "nombre": "Pionono",
+      "descripcion": "Pionono con harina común.",
+      "precio": "$3.800",
+      "foto": "img/pionono comun.jpg",
+      "disponible": true
     }
   ]
 }
